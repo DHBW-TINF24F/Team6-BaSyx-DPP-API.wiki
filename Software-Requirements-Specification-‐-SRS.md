@@ -6,7 +6,6 @@
 | **Version** | 1.0 | 
 | **Datum** | 2025-10-17 | 
 | **Autor** | Luca Schmoll, Magnus Lörcher | 
-| **Klassifikation** | Intern / Vertraulich | 
 ---
 
 **CHANGE HISTORY**
