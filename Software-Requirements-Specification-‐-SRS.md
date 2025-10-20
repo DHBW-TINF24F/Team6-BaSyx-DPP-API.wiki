@@ -64,14 +64,16 @@ There will be following user interfaces:
 The communication is based on a Restful API that implements the crud operations (create, read, update, delete) for the DPP via https:
 The API is defined by our generated OpenAPI Specification:
 
-- POST: /dpps
-- GET: /dpps:{dppId}
-- PATCH: /dpps:{dppId}
-- DELETE: /dpps:{dppId}
-- GET: /dppsByProductId:{productId}
-- GET: /dppsByProductIdAndDate:{productId}
-- POST: /dppsByProductId:{productId}
-- POST: /registerDPP
+| http Method | Endpoint |
+|-------------|----------|
+| Post | /dpps |
+| Get | /dpps/{dppID} |
+| Patch | /dpps/{dppID}|
+| Delete | /dpps/{dppID}|
+| Get | /dppsByProductID/{productID}|
+| Get | /dppsByProductIDAndDate/{productID}?date={Timestamp}|
+| Post | /dppsByProductID/{productID}
+| Post | /registerDPP |
 
 ### 7.  Operations
 The Operation contains the local development enviroment with production-ready builds hosted publicly.
