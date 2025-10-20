@@ -76,15 +76,6 @@ The API is defined by our generated OpenAPI Specification:
 | Post | /dppsByProductID/{productID}
 | Post | /registerDPP |
 
-<div style="text-align: center;">
-
-| Produkt | Preis |
-| :---: | :---: |
-| Laptop | 1200 |
-| Monitor | 300 |
-
-</div>
-
 ### 7.  Operations
 The Operation contains the local development enviroment with production-ready builds hosted publicly.
 ### 8.  Site Adaptation Requirements
