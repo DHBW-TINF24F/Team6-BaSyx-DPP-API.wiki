@@ -93,7 +93,7 @@ The project milestones are:
 
 
 
-![Timeline](Timeline.png)
+![Timeline](https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/BC/Timeline.png)
 
 
 *Figure 1. Project timeline.*
