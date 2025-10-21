@@ -6,6 +6,7 @@
 | **Version** | 1.2 | 
 | **Date** | 2025-10-17 | 
 | **Author** | Luca Schmoll, Magnus Lörcher | 
+
 ---
 
 ### **Change History**
@@ -15,6 +16,7 @@
 | 1.1         | 18.10.2025 | Luca Schmoll, Magnus Lörcher | Fill Point 1-6                           |
 | 1.2         | 21.10.2025 | Luca Schmoll, Magnus Lörcher | Fill Point 6-9                           |
 
+---
 
 ## Definitions, acronyms, and abbreviations
 
@@ -27,6 +29,8 @@
 **UI** - User Interface\
 **RestAPI** - 
 
+---
+
 ## References
 
 | ID | Document | Description | 
@@ -34,6 +38,8 @@
 | *\[R1\]* | DIN EN 18222 | Primary standard for API design. | 
 | *\[R2\]* | BaSyx Documentation | Official documentation of the Eclipse BaSyx framework. | 
 | *\[R5\]* | HARTING DPP solution | Analysis object for UI design. |
+
+---
 
  ## 1. SRS Overview
  ## 2. Purpose
