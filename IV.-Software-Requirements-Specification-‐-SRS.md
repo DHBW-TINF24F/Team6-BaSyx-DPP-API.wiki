@@ -1,25 +1,44 @@
 # Software Requirements Specification
 
-| Metadaten | Wert | 
+| Metadata | Value | 
 | :--- | :--- | 
-| **Projektname** | Team 6 BaSyx DPP API (DIN EN 18222) | 
-| **Version** | 1.0 | 
-| **Datum** | 2025-10-17 | 
-| **Autor** | Luca Schmoll, Magnus Lörcher | 
+| **Projectname** | Team 6 BaSyx DPP API (DIN EN 18222) | 
+| **Version** | 1.2 | 
+| **Date** | 2025-10-17 | 
+| **Author** | Luca Schmoll, Magnus Lörcher | 
 ---
 
-**CHANGE HISTORY**
-
+### **Change History**
 | **Version** | **Date**   | **Author**      | **Comment**                                           |
 |-------------|------------|-----------------|-------------------------------------------------------|
 | 1.0         | 16.10.2025 | Luca Schmoll, Magnus Lörcher | Initial creation of the document         |
 | 1.1         | 18.10.2025 | Luca Schmoll, Magnus Lörcher | Fill Point 1-6                           |
-| 1.2         | XX.XX.2025 | Luca Schmoll, Magnus Lörcher | -                                        |
+| 1.2         | 21.10.2025 | Luca Schmoll, Magnus Lörcher | Fill Point 6-9                           |
+
+
+## Definitions, acronyms, and abbreviations
+
+**SRS** - Software Requirements Specification\
+**DPP** - Digital Product Passport\
+**DIN EN 18222** - Standard for the programming interfaces (APIs) of the DPP\
+**AAS** - Asset Administration Shell\
+**BaSyx** - Industry 4.0 base system\
+**OpenAPI** - Standard for the description of RESTful APIs\
+**UI** - User Interface\
+**RestAPI** - 
+
+## References
+
+| ID | Document | Description | 
+| :--- | :--- | :--- | 
+| *\[R1\]* | DIN EN 18222 | Primary standard for API design. | 
+| *\[R2\]* | BaSyx Documentation | Official documentation of the Eclipse BaSyx framework. | 
+| *\[R5\]* | HARTING DPP solution | Analysis object for UI design. |
 
  ## 1. SRS Overview
  ## 2. Purpose
 
-The aim of this project is to develop a REST API based on DIN EN 18222 that combines various information from the existing BaSyX Components APIs and presents it clearly in DPP format. This will then be implemented on the frontend to create a coherent overall product consisting of frontend and backend.
+The aim of this project is to develop a REST API based on **DIN EN 18222** that combines various information from the existing BaSyX Components APIs and presents it clearly in DPP format. This will then be implemented on the frontend to create a coherent overall product consisting of frontend and backend.
 
  ## 3. Scope
  The scope encompasses:
@@ -35,10 +54,9 @@ The aim of this project is to develop a REST API based on DIN EN 18222 that comb
  ### 1.  System Interfaces
 The product integrats into the existing decentralized basic BaSyx System.\
 The following system will be interfaced with:
-
-1. BaSyx AAS Registry
-2. BaSyx AAS Server
-3. OpenAPI/Swagger
+1. **BaSyx AAS Registry**
+2. **BaSyx AAS Server**
+3. **OpenAPI/Swagger**
 
 The AAS Registry is needed to find the DPP's as an AS instance within the catalog.\
 The AAS Server supplies the AAS instances.\
@@ -63,7 +81,6 @@ There will be following user interfaces:
 The communication is based on a Restful API that implements the crud operations (create, read, update, delete) for the DPP via https:
 The API is defined by our generated OpenAPI Specification:
 
-
 | http Method | Endpoint |
 |-------------|----------|
 | Post | /dpps |
@@ -75,17 +92,41 @@ The API is defined by our generated OpenAPI Specification:
 | Post | /dppsByProductID/{productID}
 | Post | /registerDPP |
 
-### 7.  Operations
-The Operation contains the local development enviroment with production-ready builds hosted publicly.
-### 8.  Site Adaptation Requirements
-### 9.  Interfaces with Services
-## 5.  Product Functions
-## 6.  User Characteristics
-## 7.  Limitations
-## 8.  Assumtions and Dependancies
-## 9.  Apportioning of Requirements
+### 5.  Operations
+The Operation contains the local development enviroment with production-ready builds hosted publicly. There will be a docker-compose File to setup the API within the BaSyx Framework.
+
+## 6.  Product Functions
+| Product | Function |
+|---|---|
+|OpenAPI-Specification | Define a complete OpenAPI Specifcation based on the **DIN EN 18222** |
+|Rest API & Lifecycle | Provide API calls for DPP Lifecycle Management based on OpenAPI Specification as well as existing BaSyX API Calls |
+|DPP Viewer | Frontend for the RestAPI |
+|Demo | Provide short illustration of DPP Lifecylce Management for Stakeholders |
+
+## 7.  User Characteristics
+There are three primary stakeholders affected by this project, each with different requirements for the project:
+|Group| Requirements |
+|---|---|
+|End-User| Requires an intuitive, clearly structured product for a use without having knowledge about BaSyx Framework. |
+|DPP-Developer| Requires a clear API definition and correct AAS semantics. |
+|BaSyx-Developer| Requires high code quality and good documentation in order to be able to work with further developments and integrate them into the BaSyx Framework. |
+
+## 8.  Limitations
+The following limitations affect the project:
+|Type | Restriction|
+| --- | ---|
+| Conformaty | The Rest API has to conform to *DIN EN 1822* which strongly defines endpoints, parameters and results|
+| Existring structur | The project has to fit into the existing BaSyx project structure limiting the code structure|
+| Data format | Due to *Conformaty* the Rest API has to use JSON exclusifly for API communication |
+
+## 9.  Assumtions and Dependancies
+| Assumption | Description | 
+| --- | --- | 
+| Availability of BaSyx| The existing BaSyx infrastructure is stable and reliable. | 
+| DIN EN 18222 | The Norm is available from the beginning and is fully interpreted before OpenAPI-Specification is generated. | 
+| Buildchain | The local build process for the forked Repository exists and can be used for development.|
+
 ## 10.  Specified Requirements
-## 11.  External Interfaces
 ## 12.  Functions
 ## 13.  Usability Requirements
 ## 14.  Performance Requirements
