@@ -1,10 +1,4 @@
-This page contains the documents
-
-
-
-
-
-# BUSINESS CASE: BaSyx DPP API 
+# Business Case: BaSyx DPP API 
 
 **TIN24F, SWL Practice project 2025/2026**
 
