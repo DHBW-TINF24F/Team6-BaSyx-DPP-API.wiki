@@ -1,1 +1,0 @@
-Here it the setup tutorial
