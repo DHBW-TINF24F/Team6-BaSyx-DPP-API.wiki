@@ -16,29 +16,40 @@ TIN24F, SWL Practice project 2025/2026
 | Testmanager      | Manuel Lutz     | <inf24224@lehre.dhbw-stuttgart.de> |
 | Systemarchitekt  | Noah Becker     | <inf24038@lehre.dhbw-stuttgart.de> |
 | Technical writer | Fabian Steiß    | <inf24138@lehre.dhbw-stuttgart.de> |
-| UI-Designer      | Felix Schulz    | <inf24075@lehre.dhbw-stuttgart.de> |
+| UI-Designer      | Felix Schulz    | <inf24075@lehre.dhbw-stuttgart.de> |
 
 Address: Lerchenstraße 1
 
 70178 Stuttgart
 
-**Version Control**
-
-| **Version** | **Date**   | **Author**      | **Comment**                         |
-|---|---|---|---|
-| 1.0         | 12.10.2025 | Nataliia Chubak | Initial and create the CRS          |
-| 1.1         | 17.10.2025 | Magnus Lörcher ||
-| 1.2         | 18.10.2025 | Magnus Lörcher ||
-| 1.3         | 27.10.2025 | Magnus Lörcher ||
-| 1.3         | 31.10.2025 | Magnus Lörcher ||
 
 ## Table of contents
 
-1. Introduction
-1. Scope
-1. Product environment
-1. Product use
-1. Referenzen
+1. [Introduction](#introduction)
+1. [Scope](#scope)
+1. [Business Processes](#business-processes---bp)
+    1. [BP01 API implementation and infrastructure setup](#bp01-api-implementation-and-infrastructure-setup)
+    1. [BP02 Usability concept and DPP viewer](#bp02-usability-concept-and-dpp-viewer)
+    1. [BP03 Hosting and documentation](#bp03-hosting-and-dokumentation)
+1. [Use cases](#use-cases)
+    1. [UC01 create / register DPP](#ucxx-createregister-dpp)
+    1. [UCxx read / search for DPP](#ucxx-readsearch)
+    1. [UCxx update DPP](#ucxx-update-dpps)
+    1. [UCxx DPP viewer](#ucxx-dpp-viewer)
+    1. [UCxx export DPPs](#ucxx-exporting-dpps)
+1. Functional Requirements
+    1. [FR OpenAPI-Specification](#fr-openapi-specification)
+    1. [FR Backend implementation](#fr-backend-implementation)
+    1. [FR DPP-viwer/frontend](#fr-dpp-viewerfrontend)
+    1. [FR Usability concept and workflow definition](#fr-usability-concept-and-workflow-definition)
+    1. [FR Creation of DPP examples](#fr-creation-of-dpp-examples)
+    1. [FR Documentation](#fr-documentation-creation)
+    1. [FR DPP search](#fr-dpp-search)
+1. None Functional Requirements
+    1. [NFR Performance](#nfr-performance)
+    1. [NFR Deployability](#nfr-deployability)
+    1. [NFR Hosting on demo server](#nfr-hosting-on-demoserver)
+    1. [NFR Code quality](#nfr-code-quality)
 
 ## Introduction
 This document defines and specifies the requirements for the implementation of a *REST-API* for the management of Digital Product Pass (DPP) acording to **DIN-EN 18222**. The implementation includes both a backend for the **REST-API** as well as a frontend for users to interact/manage DPP's with. The implementation will be built upon the BaSyx framework.\
@@ -59,7 +70,8 @@ The main goal of this project is the implementation of a **REST-API** for the ma
 | Infrastructure and Deployment | The project will be hosted on a publically available server for demonstration purposes.|
 | Documentation | The enire project documentation will be hosted in the wiki of the GitHub repository. |
 
-## Product use
+<br>
+<br>
 
 ## Business Processes - BP
 ### BP01: API implementation and infrastructure setup
@@ -91,139 +103,150 @@ The main goal of this project is the implementation of a **REST-API** for the ma
 | Checkpoints | <ul><li>The demo server is accessable publicaly</li><li>The solution runs on the demo server</li><li>The documentation is finalized</li></ul> |
 
 ## Use cases
-### UCxx develop OpenApi-specification
+### UC01 create/register DPP
 
 |||
 |---|---|
-| ID | UCxx|
-| Description| Convert the **DIN-EN 18222** endpoint definitions in to OpenApi-specification|
-| Roles involved| System architect, Developer|
-| Prerequisit| A copy of **DIN-EN 18222**|
-| Procedure| Convert the endpoints and methods described by **DIN-EN 18222** in an OpenApi-Specification as yaml|
-| Result| A full OpenAPI-Specification based on **DIN-EN 18222** is available.|
+| ID | UC01|
+| Description| Create a new AAS instance or import an existing one and add additional information/submodles for the Dpp.|
+| Roles involved||
+| Prerequisit| Existing BaSyx backend with AAS API|
+| Procedure| Using the existing AAS API of BaSyx register or create a new AAS instance through the Dpp API. |
+| Result| The user can create or import AAS instances and use the DPP for further management|
 
 
-### UCxx Usability workflow definition
+### UC02 read/search
+|||
+|---|---|
+| ID | UC02|
+| Description| Search through the DPP database and read data from it|
+| Roles involved||
+| Prerequisit| Existing BaSy backend with AAS API|
+| Procedure| Identify the DPP in question by either an ID(API endpoint: dpps/{dppId}) or by an AAS atribute. Show available information on the requested DPP in the Dpp viewer.|
+| Result| The user can search through existing DPPs and show their information|
+
+
+### UC03 Update DPPs
+|||
+|---|---|
+| ID | UC03|
+| Description| Update an existing DPPs status or submodles for lifecycle management|
+| Roles involved||
+| Prerequisit| BaSyx API, Search DPPs|
+| Procedure| Search for a DPP using the functionality described above. Edit the DPPs status to refelct changes in the lifecycle|
+| Result| The user can manage the lifecycle of an existing DPP|
+
+
+### UC04 DPP viewer
+|||
+|---|---|
+| ID | UC04|
+| Description| Graphical user interface for the user to interact with to manage their DPPs. Abstraction layer of the backend API|
+| Roles involved||
+| Prerequisit| DPP backend API is implemented (at least partialy)|
+| Procedure| Implement a coherent and intuitive UI to provide an abstraction layer for the DPP backend. All functionality of the backend is covered in the frontend.|
+| Result| The user can use the DPP viwer to manage their DPPs|
+
+
+### UC05 Exporting DPPs
 |||
 |---|---|
 | ID | UCxx|
-| Description| Define a Usability concept / workflow for the DPP-viewer.|
-| Roles involved| Projectmanager,Developer|
-| Prerequisit| Analysis of the existing BaSyx solution|
-| Procedure| Analyse existing UI solutions. Identify the best practices of BaSyx to keep the UI coherent and intuitive for the user. Define workflows for every user action such as: update Dpp or find Dpp.|
-| Result| There are workflows for all user Interactions. As well as a usability concept for the UI|
-
-
-### UCxx Implementation and Testing
-|||
-|---|---|
-| ID | UCxx|
-| Description| Implementing the back and frontend as defined. Test the implemented solutions.|
-| Roles involved| Developer, Tester|
-| Prerequisit| Usability concept, OpenAPI-Specification|
-| Procedure| Implement the defined backend and frontend. Continually test their interaction and integrity with module, system and integration tests.|
-| Result| A fully tested and functional implementation of all requirements.|
-
-
-### UCxx User and Developer documentation
-|||
-|---|---|
-| ID | UCxx|
-| Description| A user documentation on how to use the Dpp-viewer. A developer Documentation to enable continues development after the projects conclusion.|
-| Roles involved| Projectmanager, Technical Writer|
-| Prerequisit| The solution is implemented|
-| Procedure| Document the developed solution for future users. Every user action should be explained in the wiki of the repository. To enshure the project and be expanded on in the future the development Documentation should inclued instructions on the setup used as well as explenations for the developed features.|
-| Result| The project is fully documented|
-
-
-### UCxx understanding the BaSyx-Infrastructure
-|||
-|---|---|
-| ID | UCxx|
-| Description| Successfully understand the BaSyx build chain|
-| Roles involved| Software Architect, Developer|
-| Prerequisit| The BaSyx repository is forked|
-| Procedure| Use the available Documentation of BaSyx|
-| Result| |
+| Description| Export existing DPPs as JSON/AASX|
+| Roles involved||
+| Prerequisit|BaSyx API, Search for DPPs|
+| Procedure| Find the requested DPP in the existing ones. Give an option to export the DPP for sharing or future importing|
+| Result| The user can export an existing DPP|
 
 
 ## Functional Requirements
 
-### FR OpenAPI-Specification
+### FR01 OpenAPI-Specification
 |||
 |---|---|
 | ID | FR01|
 | Description| The REST-API for the Dpp is described in an OPEN-API-Specification based on the **DIN-EN 18222** |
-| Fit Criterion| |
 
-### FR Bachend implementation
+### FR02 Norm conformaty
+|||
+|---|---|
+| ID | FR02 |
+| Description| The REST-API has to implement all endpoints and operations described in **DIN-EN 18222**|
+
+### FR03 Backend implementation
 |||
 |---|---|
 | ID | FR02|
-| Description| The REST-API defined by FR01 is developed |
-| Fit Criterion| |
+| Description| Every DPP action described by **DIN-en 18222** is implemented in the DPP backend. This can either be a mapping to an existing AAS API call or an implementation of new functionality.|
 
-### FR Dpp-viewer/frontend
+### FR04 DPP search
+|||
+|---|---|
+| ID | FR07|
+| Description| The existing DPPs are searchable by ID or other DPP parameter.|
+
+### FR05 Creation of Dpp examples
+|||
+|---|---|
+| ID | FR05|
+| Description| To demonstrate the capabilities of the Dpp viewer/backend a few example Dpps are created / chosen.|
+
+
+### FR06 DPP export as JSON
+|||
+|---|---|
+| ID | FR06|
+| Description| see UC|
+
+### FR06 Dpp-viewer/frontend
 |||
 |---|---|
 | ID | FR03|
-| Description| A webbased frontend where users can use the REST-API backend for their Dpp lifecycle management|
-| Fit Criterion| |
+| Description| A web based frontend where users can use the REST-API backend for their Dpp lifecycle management|
 
-### FR Usability concept and workflow definition
+### FR07 Usability concept and workflow definition
 |||
 |---|---|
 | ID | FR04|
 | Description| A usability concept and workflows for all possible user interactions in the Dpp-viewer are defined to enshure optimal user guidance|
-| Fit Criterion| |
 
-### FR Creation of Dpp examples
-|||
-|---|---|
-| ID | FR05|
-| Description| To demonstrate the capabilities of the Dpp viewer a few example Dpps are created / chosen.|
-| Fit Criterion| |
 
-### FR Documentation creation
+### FR08 Documentation creation
 |||
 |---|---|
 | ID | FR06|
-| Description| The project documentation allows future users or developers to continue the project|
-| Fit Criterion| |
+| Description| The project documentation allows future users or developers to continue the project. Every importand development step is documented. A user documentation is created to allow users to setup the DPP lifecycle management|
+
+### FR09 Locale build chain
+|||
+|---|---|
+| ID | FR09|
+| Description| The development build chain for BaSyx is setup and can be used to develop, test and deplay changes.|
+
 
 ## Nonfunctional Requirements
 
-### NFR Familiarizing
+
+### NFR Performance
 |||
 |---|---|
 | ID | NFR01|
-| Description| The team has to familiarize them selfes with the BaSyx infrastructure and best practices|
-| Fit Criterion| |
+| Description| The DPP API calls are optimized for run time and server load. The p95 respons time for 100 simultanius read requests should <300ms. The p95 respons time for an indexed search with a hit before 10k entries should be <800ms|
 
-### NFR Local build-chain
+### NFR Deployability
 |||
 |---|---|
 | ID | NFR02|
-| Description| A local build chain for the BaSyx solution is setup for future development and testing|
-| Fit Criterion| |
+| Description| There exists a containerized version of the project for easy deployment using docer|
 
 ### NFR Hosting on Demoserver
 |||
 |---|---|
 | ID | NFR03|
 | Description| The project is hosted on a publically accessible demo server for presentation, testing and development|
-| Fit Criterion| |
 
-### NFR BaSyx UI analysis
+### NFR Code quality
 |||
 |---|---|
 | ID | NFR04|
-| Description| An existing BaSyx UI needs to be anylised to help with the Usability concept and workflows|
-| Fit Criterion| |
-
-### NFR Code Quality
-|||
-|---|---|
-| ID | NFR05|
-| Description| The implemented code should be self documenting and adhere to clean code principals|
-| Fit Criterion| |
+| Description| The development process is documented and reviewd regularly to enshure adherence to best practices|
