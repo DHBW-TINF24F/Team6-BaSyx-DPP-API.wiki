@@ -112,7 +112,7 @@ Ein DPP entspricht einer AAS mit den DPP-relevanten Submodellen. Die Struktur de
 7. **Circularity (IDTA-02035-7):** Beinhaltet Informationen zur Wiederverwendbarkeit und Nachhaltigkeit.
 
 ## 2. Anwendungsfälle
-Die Anwendungsfälle für diese Software können innerhalb des <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/CRS/crs.md#4-use-cases">CRS</a> (Kapitel 04) gefunden werden.
+Die Anwendungsfälle für diese Software können innerhalb des <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/CRS/TINF24F_CRS_Team_6_0v1.md#use-cases">CRS</a> (Kapitel 04) gefunden werden.
 
 ## 3. Funktionale Anforderungen (FR)
 Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt definiert. Diese unterteilen sich in Anforderungen an das Backend (Daten und API) und Anforderungen an das Frontend.
@@ -241,7 +241,8 @@ Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt d
 |Priorität|4 - Hoch|
 |Akzeptanzkriterium|Eine Seitenleiste mit den DPP relevanten Submodellen existiert.|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-02.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-02.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 2: Seitenleiste der HARTING-Lösung</i> </p>
 
 ### FR-FE-03
 |ID|FR-FE-03|
@@ -259,7 +260,8 @@ Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt d
 |Priorität|3 - Mittel|
 |Akzeptanzkriterium|Ein Highlighting der aktuellen Kategorie existiert|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-04.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-04.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 3: Highlighting des Submodells innerhalb des DPP Viewers der HARTING Lösung</i> </p>
 
 ### FR-FE-05
 |ID|FR-FE-05|
@@ -269,7 +271,8 @@ Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt d
 |Priorität|4 - Hoch|
 |Akzeptanzkriterium|Ein Menü mit Wechsel in die anderen Modi muss Verfügbar sein.|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-05.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-05.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 5: Menüwechsel innerhalb der HARTING Lösung</i> </p>
 
 ### FR-FE-06
 |ID|FR-FE-06|
@@ -279,17 +282,19 @@ Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt d
 |Priorität|3 - Mittel|
 |Akzeptanzkriterium|Die Informationen sind auffindbar.|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-06.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-06.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 6: Headerinformationen des DPP innerhalb der HARTING Lösung</i> </p>
 
 ### FR-FE-07
 |ID|FR-FE-07|
 |---|---|
 |Name|Anzeige der einzelnen Kategorien|
-|Beschreibung|Das System muss eine übersichtliche, zweispaltige Darstellung der Informationen innerhalb des einzelen Modelle bieten.|
+|Beschreibung|Das System muss eine übersichtliche, zweispaltige Darstellung der Informationen innerhalb des einzelnen Modelle bieten.|
 |Priorität|5 - Sehr hoch|
 |Akzeptanzkriterium|Die Informationen sind im Viewer übersichtlich verfügbar.|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-07.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-07.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 7: Übersicht der zweispaltigen Darstellung innerhalb der HARTING Lösung</i> </p>
 
 ### FR-FE-08
 |ID|FR-FE-08|
@@ -307,7 +312,8 @@ Innerhalb dieses Kapitels werden die funktionalen Anforderungen an das Produkt d
 |Priorität|3 - Mittel|
 |Akzeptanzkriterium|Tooltips sind auffindbars|
 
-<img src="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/SRS/screenshots/FR-FE-09.png" style="height: 300px; width: 500px">
+<p align="center"><img src="./screenshots/FR-FE-09.png" style="height: 300px; width: 500px"></p>
+<p align="center"> <i>Abbildung 8: Tooltips innerhalb der HARTING-Lösung</i> </p>
 
 ### FR-FE-10
 |ID|FR-FE-10|
@@ -372,7 +378,7 @@ Contract[Contract‑Tests DIN EN 18222]
   Performance[Leistungstests] --> Integration
   Unit[Unit‑Tests Mapping/Validation] --> |kontinuierlich|Unit[Unit‑Tests Mapping/Validation]
 ```
-<p align="center"> <i>Abbildung 5: Teststrategie</i> </p>
+<p align="center"> <i>Abbildung 9: Teststrategie</i> </p>
 
 ## 7. Mockups/Wireframes
 Mockups und Wireframes können <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/tree/main/PROJECT/PM/Mockups%20%26%20Wireframes">hier</a> gefunden werden.
