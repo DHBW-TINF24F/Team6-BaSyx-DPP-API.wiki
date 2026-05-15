@@ -13,7 +13,6 @@
 ### Definition of tasks
  > **DIN EN 18222** “Digital product passport – Application programming interfaces (APIs) for product passport lifecycle management and searchability” describes a REST API that is to be implemented in the BaSyx framework as part of this task, both on the backend and frontend sides. The exact task can be found <a href="https://github.com/DHBW-TINF24F/.github/blob/main/project6_basyx_dpp_api.md">here</a>.
 
-
 ---
 
 ### Team 6
@@ -49,10 +48,11 @@
 4.  [Work breakdown structure](#4-work-breakdown-structure-psp)
 5.  [Milestones and delivarebles](#5-milestones-and-deliverables)
 6.  [Gantt chart 3rd Semester](#6-gantt-chart-3rd-semester)
-7.  [Risks](#7-risks)
-8.  [Soft- and Hardware requirements](#8-soft--and-hardware-requirements)
-9.  [Communication and reporting](#9-communication-and-reporting)
-10. [Project deliveries](#10-project-deliveries)
+7.  [Gantt chart 4th Semester](#7-gantt-chart-4th-semester)
+8.  [Risks](#7-risks)
+9.  [Soft- and Hardware requirements](#8-soft--and-hardware-requirements)
+10.  [Communication and reporting](#9-communication-and-reporting)
+11. [Project deliveries](#10-project-deliveries)
 
 ---
 
@@ -62,7 +62,7 @@ The goal of the project is to develop a complete, two-sided REST API solution fo
 
 The outcome of this project lies in the establishment of standardized lifecycle management. The implementation of the solution is intended to improve the searchability of the DPP and increase overall service efficiency.
 
-The main tasks include the phases of analysis, design, coding, documentation, and testing. The budget for this project is specified in detail in the business case (<a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/BC/TINF24F_BC_Team_6_0v3.md">BC</a>). The project will officially begin with the introductory lecture on September 19, 2025, and end with the final presentation and project submission in 2026 (exact end date to be determined).
+The main tasks include the phases of analysis, design, coding, documentation, and testing. The budget for this project is specified in detail in the business case (<a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/BC/TINF24F_BC_Team_6_1v3.md">BC</a>). The project will officially begin with the introductory lecture on September 19, 2025, and end with the final presentation and project submission in 2026 (exact end date to be determined).
 
 ---
 
@@ -85,15 +85,13 @@ Time frame and phases:
 
 ---
 
-
 ## 4. Work breakdown structure (PSP)
 
-![WBS](https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/PM/images/WBS.png)
+![WBS](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/WBS.png)
 
 <p align="center"> <i>Figur.1 Work breakdown structure (PSP)</i> </p> 
 
 ---
-
 
 ## 5. Milestones and deliverables
 
@@ -101,7 +99,7 @@ Time frame and phases:
 
 | Nr  | Milestone name             | Week   | Responsible person                  | Deliverable |
 |-----|----------------------------|--------|-------------------------------------|-------------|
-| M1  | Project-Kickoff            | 1      | Whole team                          | 1. Project kick-off protocol (protocol of the first meeting)<br>2. Task distribution matrix (roles and initial responsibilities) |
+| M1  | Project-Kickoff I         | 1      | Whole team                          | 1. Project kick-off protocol (protocol of the first meeting)<br>2. Task distribution matrix (roles and initial responsibilities) |
 | M2  | Analysing the requirements | 2–4    | Nataliia Chubak, Magnus Lörcher     | 1. Detailed stakeholder analysis<br>2. Business case (BC)<br>3. Customer Requirements Specification (CRS) |
 | M3  | Project plan               | 5–6    | Nataliia Chubak                     | 1. Project structure plan (initial rough schedule and scoping)<br>2. Initial product backlog (prioritised CRS requirements) |
 
@@ -115,18 +113,47 @@ Time frame and phases:
 | M7  | Final preparation                      | 11       | Whole team, Manuel Lutz                        | 1. Final project plan update (parallelised tasks, dependencies)<br>2. PowerPoint presentation (first version) |
 | M8  | Semester-Review                        | 21.11.25 | Whole team                                     | 1. Presentation – results of analysis & design phase, final repository |
 
+### Phase III: Development
+
+| Nr  | Milestone name                        | Week     | Responsible person                             | Deliverable |
+|-----|----------------------------------------|----------|------------------------------------------------|-------------|
+| M9 | Project-Kickoff II | 12 | Nataliia Chubak | 1. Update Project structure plan, including Implementation and Testing<br> 2. Create Gantt-Diagram for 4th semester <br> 3. Create task distribution matrix (initial responsibilities) |
+| M10 | Backend implementation | 13-14 | Fabian Steiß, Luca Schmoll, Magnus Lörcher | Implementation of backend into an exiting backend<br> 1. Develop Java spring <br> 2. Implementation of the DPP API-Specification <br> 3. Update the BaSyx Backend services <br> 4. Develop Docker Container <br> 5. Mock backend data for frontend development <br> |
+| M11 | Frontend implementation | 15-16 | Noah Becker, Felix Schulz, Nataliia Chubak | 1. Connect to Backend <br> 2. Frontend implementation <br> 3. Develop Editor <br> 4. Develop of Quick-Actions <br> 5.Dashboard-Functions <br> 6.Develop of Search/Filter Tabs |
+| M12 | Demo Server | 17 | Noah Becker | Configuration and protection of a server accessible via the internet for demonstating functionality |
+
+### Phase IV: Testing
+| Nr  | Milestone name                        | Week     | Responsible person                             | Deliverable |
+|-----|----------------------------------------|----------|------------------------------------------------|-------------|
+| M13 | Functional testing | 18 | Manuel Lutz | 1. Creating Issue-Tracker for Systemtest <br> 2. Modular tests<br> 3. Validation tests<br> |
+| M14 | Integration and system tests | 17 | Manuel Lutz | 1. End-to-end test<br> 2. Interaction test<br> |
+| M15 | Usability testing | 19 | Manuel Lutz | User Acceptance Test |
+| M16 | Documentation Review | 20-21 | Whole team | Preparation the documentation:<br> 1. PM -> Nataliia Chubak<br> 2. UserDocu -> Fabian Steiß<br> 3. STR -> Manuel Lutz<br> 4.STP -> Manuel Lutz<br> 5. MOD (Web Interface) -> Felix Schulz<br> 7. MOD <br>  8. MOD <br> 9. MOD <br> 10. Meeting Minutes -> Nataliia Chubak |
+| M17 | Final Presentation | 22.05.2026 | Whole team | Final presentation – results of development & testing + final repository |
+
 ---
 
 ## 6. Gantt chart 3rd Semester
 
-![Gantt chart](https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/PM/images/Gantt_analyse.png)
+![Gantt chart](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/Gantt_analyse.png)
 
-<p align="center"> <i>Figur.2 Gantt chart 3rd Semester (Phase I)</i> </p>  
+<p align="center"> <i>Figur.2 Gantt chart 3rd Semester (Phase I - Analysis)</i> </p>  
 
+![Gantt chart](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/Gantt_design.png)
 
-![Gantt chart](https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/PM/images/Gantt_design.png)
+<p align="center"> <i>Figur.3 Gantt chart 3rd Semester (Phase II - Design)</i> </p> 
 
-<p align="center"> <i>Figur.3 Gantt chart 3rd Semester (Phase II)</i> </p> 
+---
+
+## 7. Gantt chart 4th Semester
+
+![Gantt chart](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/Gantt_dev.jpg)
+
+<p align="center"> <i>Figur.5 Gantt chart 4th Semester (Phase III - Development)</i> </p>  
+
+![Gantt chart](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/Gantt_testing.png)
+
+<p align="center"> <i>Figur.5 Gantt chart 4th Semester (Phase IV - Testing)</i> </p> 
 
 ---
 
@@ -138,28 +165,31 @@ Time frame and phases:
 | Rolle: Project manager|  - Planning & control |
 | *E-mail: inf24271@lehre.dhbw-stuttgart.de* |  - PSP (Project structure plan) |
 | *MatrikelNr: 6401719* |  - BC (Business Case) |
-| |  - Usability Concept |
-| |  - Coding (Frontend)|
-| |  - Presentation |
-| |  - PowerPoint |
-| | - Meetings Minutes (X-X Weeks)
+| | - Usability Concept |
+| | - Coding (Frontend)|
+| | - Presentation |
+| | - Meetings Minutes (12-21 Weeks)
 | **Magnus Lörcher** |
 | Role: Product manager |  - CRS (Customer Requirements Specification) |
 | *E-mail: inf24155@lehre.dhbw-stuttgart.de* | - Market and demand analysis|
 | *MatrikelNr: 6699202* | - Coding (Backend) |
 | |- Usability concept |
+| | - MOD: DPP Backend |
+| |  - PowerPoint II |
 | | - Presentation |
 | **Luca Schmoll** | |
 | Role: Product manager |- SRS (System Requirements Specification) |
 | *E-mail: inf24137@lehre.dhbw-stuttgart.de* | -  Usability concept |
 | *MatrikelNr: 5919706* | - Coding (Backend) |
 | | - Market and demand analysis|
+| | - MOD: DPP Backend |
 | | - Presentation |
+| | - PowerPoint II |
 | **Fabian Steiß** | |
 | Role: Technical writer | - Meetings Minutes (1-11 Weeks)|
 | *E-mail: inf24138@lehre.dhbw-stuttgart.de* |  - Usability concept |
 | *MatrikelNr: 5934347* |  - User Manual |
-| | - MOD    |
+| | - MOD: DPP API |
 | | - Readme |
 | | - Wiki   |
 | | - Coding (Backend)|
@@ -179,22 +209,21 @@ Time frame and phases:
 | *E-mail: inf24038@lehre.dhbw-stuttgart.de* | - Backend implementation |
 | *MatrikelNr: 1871817* | - Infrastructure setup |
 | | - Usability concept |
-| | - Coding (Frontend) |
+| | - Coding (Full stack) |
+| | - MOD: DPP Routing Spezification |
 | | - Presentation |
 | **Felix Schulz** | |
 | Role: UI-Designer | - UI-implementation |
 | *E-mail: inf24075@lehre.dhbw-stuttgart.de* | - Prototyping |
 | *MatrikelNr: 3954527* |  - BaSyx analysis |
-| | - Executable|
-| | - MOD (Web-Interface) |
+| | - Executable |
+| | - MOD: DPP Frontend |
 | | - Coding (Frontend) |
-| | - Testing |
 | | - Presentation |
-| | - PowerPoint I |
 
 ---
 
-## 7. Risks
+## 8. Risks
 
 | **Nr** | **Risk** | **Probability** | **Amount of damage** | **Effects** | **Measure** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -207,15 +236,13 @@ Time frame and phases:
 | 7 | Cyber attack| 20 % | Very high | The servers are hacked; data is lost. | Encryption of the server. | 
 | 8 | Illness | 40 % | Medium | Depending on the duration of the illness, several days/weeks.| In the event of long-term illness, the tasks assigned to the team member may be transferred to other team members. | 
 
+![Risk matrix](https://raw.githubusercontent.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/main/PROJECT/PM/images/matrix.JPG)
 
-![Risk matrix](https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/raw/main/PROJECT/PM/images/matrix.JPG)
-
-<p align="center"> <i>Figur.4 Risk matrix</i> </p> 
+<p align="center"> <i>Figur.6 Risk matrix</i> </p> 
 
 ---
 
-## 8. Soft- and Hardware requirements
-
+## 9. Soft- and Hardware requirements
 
 | Component | Technology |
 |------------|-------------|
@@ -227,10 +254,9 @@ Time frame and phases:
 | **Hosting** | <div>Traefik (Reverse Proxy) & Docker<br><li> [Swagger](https://srv01.noah-becker.de/uni/swe/swagger/) OpenAPI Spezifikation<br><li> [BaSyx WebUI](https://srv01.noah-becker.de/uni/swe/basyx/) Applikation</div> |
 | **Documentation** | Markdown, GitHub Wiki, Swagger UI |
 
-
 ---
 
-## 9. Communication and reporting
+## 10. Communication and reporting
 
 * **Within the team:** 
 
@@ -238,24 +264,29 @@ Meetings are every week. Meetings are held on the university premises. They are 
 At each meeting, every team member receives a task. In addition, every week, everyone reports on the progress of the task and any problems that may have arisen. The Teams platform is also used for communication, if clarification of a specific task is needed.
 The Jira platform is also used for more detailed control over the progress of tasks, which is also convenient for the team.
 
-
 * **With the customer:**
 
-All documents are visible in the GitHub repository. The documents PM, BC, CRS, SAS, SRS and MeetingMinutes are in the PROJECT folder.
+All documents and implementation with testing processes are visible in the GitHub repository. The documents PM, BC, CRS, SAS, SRS, STR, STP, User Documentation and Meeting Minutes are in the PROJECT folder.
 
 ---
 
-## 10. Project deliveries
-The project´s deadline (first part) is officially set on 21.11.2025.
+## 11. Project deliveries
+The project´s deadline is officially set on 22.05.2026.
 
-Officially, the following tasks must be completed in the project (first part):
+Officially, the following tasks must be completed in the project:
 * **GitHub:** The GitHub repository needs to be cleaned up, and its wiki has to be updated.
 * **Documentation:** The complete set of documents must be delivered:
-    * CRS (Customer Requirement Specification)
-    * BC (Business Case)
-    * SRS (Software Requirement Specification)
-    * SAS (Software Architecture Specification)
-    * PSP (Project structure plan - PM)
-    * Protokolle (Protocols/Meeting Minutes)
-    * Mockups
-* **Product presentation I**
+    * Project structure plan 
+    * Customer Requirement Specification <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/CRS/crs.md">CRS</a>
+    * Business Case <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/BC/TINF24F_BC_Team_6_1v3.md">BC</a>
+    * Software Requirement Specification <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/SRS/SRS.md">SRS</a>
+    * Software Architecture Specification <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/SAS/TIN24F_SAS_Team_6_0v1.md">SAS</a>
+    * Protocols/Meeting Minutes <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/MEETING_PROTOCOLS/README.md">Meeting Minutes</a>
+    * User Manual <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/USER_MANUAL/usermanual.md">User Manual</a> 
+    * Developer README (Setup, local development, backend & frontend) <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/README.dev.md">DevReadme</a>
+    * Mockups <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/tree/main/PROJECT/PM/Mockups%20%26%20Wireframes">Mockups</a>
+    * Module documentation <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/tree/main/PROJECT/MOD">MODs</a>
+    * System Test Report <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/STP/TINF24F_STP_Team_6_0v1.md">STr</a>
+    * Software Test Plan <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/blob/main/PROJECT/STR/TINF24F_STR_Team_6_0v1.md">STP</a>
+* **Product presentation I&II** <a href="https://github.com/DHBW-TINF24F/Team6-BaSyx-DPP-API/tree/main/PROJECT/PRESENTATION">PowerPoint</a>
+* **Code: The source code and an executable version has to be published on GitHub Repository**
